@@ -1,41 +1,45 @@
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="assets/signal-light.svg" />
-  <img src="assets/signal-dark.svg" width="100%" alt="mr. sudo — 10 contributions in the last year, 3 public repositories, 2 stars and 2 followers" />
-</picture>
-</div>
+<h1 align="center">Hi 👋, I'm Youssef</h1>
+<h3 align="center">Low-Level Programming | Reverse Engineering</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css3&logoColor=white" alt="CSS" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/ASM%20x86-6E4C13?style=flat-square" alt="ASM x86" />
-  <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://komarev.com/ghpvc/?username=Mrsudo1&label=Profile%20views&color=0e75b6&style=flat" alt="Mrsudo1" />
 </p>
 
-## About
+## 👨‍💻 About Me
 
-Developer building useful things and sharing the work in public. Based in **everywhere**.
+Exploring low-level programming, computer architecture, and reverse engineering.
 
-## Selected work
+Building projects, learning how software works under the hood, and documenting my journey.
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/mrsudo1/ta3reeb-website">ta3reeb-website</a></h3>
-<p>Extracts SRT subtitle files from YouTube videos in any available language using an API.</p>
-<p><code>PHP</code> · ⭐ 1</p>
-</td>
+Interested in open-source development.
 
-</tr>
-</table>
+- 🌍 Based in **Cairo, Egypt**
 
-## Stack
+## 🛠️ Tech Stack
 
-`PHP` · `CSS` · `C++` · `ASM x86` · `Rust` · `JavaScript`
+<p align="left">
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript" />
+</p>
 
----
+## 📊 GitHub Stats
 
-<sub>Open to collaboration · <a href="https://github.com/mrsudo1">GitHub</a></sub>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Mrsudo1&show_icons=true&theme=merko&count_private=true" alt="Mrsudo1 GitHub stats" height="165" />
+</p>
+
+## 🔥 Streak Stats
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mrsudo1&theme=merko" alt="Mrsudo1 streak" height="165" />
+</p>
+
+## 🧮 Top Languages
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mrsudo1&layout=compact&theme=merko" alt="Top languages" height="150" />
+</p>
