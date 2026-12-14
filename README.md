@@ -28,11 +28,7 @@ Developer building useful things and sharing the work in public. Based in **ever
 <p>Extracts SRT subtitle files from YouTube videos in any available language using an API.</p>
 <p><code>PHP</code> · ⭐ 1</p>
 </td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/mrsudo1/github-notes">github-notes</a></h3>
-<p>Notes, kept in public.</p>
-<p><code>Open source</code> · ⭐ 1</p>
-</td>
+
 </tr>
 </table>
 
